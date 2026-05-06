@@ -1,1 +1,2 @@
 # Stock-management-projrct
+hgfgfgf
